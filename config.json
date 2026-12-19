@@ -9,7 +9,7 @@
     "enabled": true,
     "user_agent": "SiteScope-DefensiveAuditor/1.0 (+respects-robots-txt)",
     "respect_robots_txt": true,
-    "max_pages": 5,
+    "max_pages": 20,
     "request_delay_ms": 600,
     "timeout_seconds": 12,
     "max_body_bytes": 2097152,
@@ -24,15 +24,24 @@
     "check_security_txt": true
   },
   "port_check": {
-    "enabled": false,
+    "enabled": true,
     "nmap_path": "",
     "ports": "21,22,25,53,80,110,143,443,465,587,993,995,1433,3306,3389,5432,6379,8000,8080,8443",
     "timeout_seconds": 35
   },
   "local_secret_scan": {
-    "enabled": false,
+    "enabled": true,
     "max_file_bytes": 1048576,
-    "skip_dirs": [".git", "node_modules", "vendor", "bin", "__pycache__", ".venv", "venv", "belgeler"]
+    "skip_dirs": [
+      ".git",
+      "node_modules",
+      "vendor",
+      "bin",
+      "__pycache__",
+      ".venv",
+      "venv",
+      "belgeler"
+    ]
   },
   "resource_guard": {
     "max_cpu_percent": 75,
